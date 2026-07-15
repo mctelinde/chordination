@@ -36,7 +36,7 @@ Legend: `o` = finger placement · `0` = open string
 | B      | B    | open (0)    | —      |
 | e (hi) | G    | fret 3      | 4      |
 
-> **Tip:** Many beginners use fingers 2–1–3 (low-E, A, high-e). Using finger 4 (pinky) on the high-e frees up the middle fingers for quick transitions to chords like Cadd9.
+> **Tip:** The standard three-finger voicing (fingers 2–1–4 on low-E, A, high-e) is shown above. Using finger 4 (pinky) on the high-e frees up middle fingers for quick transitions to chords like Cadd9. Some players instead use fingers 2–1–3 and leave high-e unfingered in faster strumming.
 
 ---
 
@@ -53,7 +53,7 @@ Legend: `o` = finger placement · `0` = open string
      |   |   |   |   |   |
 ```
 
-Fingers: 2 on A-fret-2, 1 on low-E-fret-3, 3 on B-fret-3, 4 on high-e-fret-3. Opens D and G strings freely.
+Fingers: index (1) on low-E fret 3, middle (2) on A fret 2, ring (3) on B fret 3, pinky (4) on high-e fret 3. Opens D and G strings freely.
 
 ### G Major — Barre (E-shape, fret 3)
 
