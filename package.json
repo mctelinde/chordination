@@ -1,0 +1,13 @@
+{
+  "name": "chordination",
+  "version": "1.0.0",
+  "description": "Guitar chord progression documentation with markdown-first workflow",
+  "scripts": {
+    "build": "node build/build.js"
+  },
+  "dependencies": {
+    "marked": "^12.0.0"
+  },
+  "keywords": ["guitar", "chords", "music", "documentation"],
+  "license": "MIT"
+}
